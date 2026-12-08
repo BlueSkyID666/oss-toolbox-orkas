@@ -48,6 +48,7 @@ Promising open-source projects worth tracking before committing to daily use:
 | Project | Category | Notes |
 | :--- | :--- | :--- |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Research Skill | Aggregates and scores discussions from the past 30 days across Reddit, X, Hacker News, GitHub, and YouTube. Useful for fast ecosystem pulse checks when tracking English-language tech communities. |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop & Productivity | MIT-licensed desktop workspace that coordinates AI agents for research and document workflows and keeps working files with each project. |
 
 ---
 
